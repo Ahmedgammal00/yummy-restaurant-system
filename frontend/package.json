@@ -1,0 +1,14 @@
+{
+  "name": "yummy-apps",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "customer-portal",
+    "admin-dashboard"
+  ],
+  "scripts": {
+    "start:customer": "npm run start --workspace customer-portal",
+    "start:admin": "npm run start --workspace admin-dashboard",
+    "build": "npm run build --workspaces"
+  }
+}

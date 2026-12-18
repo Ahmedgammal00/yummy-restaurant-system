@@ -1,0 +1,20 @@
+# Disposable local database. The normal profile uses Oracle.
+server:
+  address: 127.0.0.1
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  cache:
+    type: simple
+  data:
+    redis:
+      repositories:
+        enabled: false
+app:
+  mail-enabled: false
+  jwt:
+    secret: "${random.value}${random.value}${random.value}"
